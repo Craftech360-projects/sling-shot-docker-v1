@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body{% block bodyattr %}{% endblock %}>
+    {% block body %}{% endblock %}
+  </body>
+  <script type="text/javascript" src="/javascripts/jquery.min.js"></script>
+  {% block footer %}{% endblock %}
+</html>

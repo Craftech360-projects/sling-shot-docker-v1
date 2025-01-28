@@ -1,0 +1,32 @@
+{% extends "layout.html" %}
+
+{% block bodyattr %} id="photos"{% endblock %}
+{% block body %}
+	<div id="user-dummy">
+		<div class="pl_user">
+			<div class="dp"><img></div>
+			<div class="name"></div>
+			<div class="buttons">
+				<a href="javascript:void(0)" class="print_button">Print</a>
+				<a href="javascript:void(0)" class="printed_button">Printed</a>
+			</div>
+		</div>
+	</div>
+	<div id="wrapper">
+		<h1>Photo Booth — Slingshot Users</h1>
+		<nav>
+			Show:
+			<a href="javascript:void(0)" title="All" class="p_all">All</a>
+			<a href="javascript:void(0)" title="Pending" class="p_pending">Pending</a>
+			<a href="javascript:void(0)" title="Printed" class="p_printed">Printed</a>
+		</nav>
+		<input id="filter" type="text" autocomplete="off" placeholder="Search…">
+	    <div id="photos_list">
+
+	    </div>
+	</div>
+{% endblock %}
+{% block footer %}
+	<script type="text/javascript" src="/socket.io/socket.io.js"></script>
+	<script type="text/javascript" src="/javascripts/photos.js"></script>
+{% endblock %}
