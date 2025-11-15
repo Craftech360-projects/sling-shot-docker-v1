@@ -36,6 +36,11 @@ body {
 
 .splash {
 	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 390px;
+	height: 390px;
+	transform: translate(-50%, -50%);
 	font-size: 150%;
 	transition: 0.6s;
 	> div {position: absolute;text-align: center; display: none}
@@ -44,7 +49,6 @@ body {
 		height: 100%;
 		display: none;
 		path {
-			fill: gray;
 			transition: 0.6s;
 		}
 	}
@@ -63,11 +67,11 @@ body {
 		}
 	}
 	.dp {
-		left: 30%;
-		top: 28.5%;
-		width: 35%;
-		margin-left: 3.5%;
-		height: 35%;
+		left: 25%;
+		top: calc(28.5% - 75px);
+		width: 45%;
+		margin-left: 2.5%;
+		height: 45%;
 		transition: 0.6s;
 		img {
 			max-width: 100%;
@@ -80,22 +84,24 @@ body {
 	.name {
 		left: 23%;
 		right: 18%;
-		top: 65%;
+		top: 63%;
 		bottom: 28.5%;
-		font-size: 130%;
+		font-size: 140%;
 		text-overflow: ellipsis;
 		font-weight: bold;
 		overflow: hidden;
+		color: #fff !important;
 	}
 	.msg {
 		left: 23%;
 		right: 18%;
-		top: 69.5%;
+		top: 70%;
 		bottom: 10%;
-		font-size: 105%;
+		font-size: 115%;
 		line-height: 105%;
 		text-overflow: ellipsis;
 		overflow: hidden;
+		color: #fff !important;
 	}
 }
 

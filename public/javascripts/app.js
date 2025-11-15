@@ -107,7 +107,7 @@ function rgbToHex(c) {
                 dummy.find('svg path').each(function(){$(this).css({fill: $(this).attr('fill')});});
                 dummy.find('svg path[fill=#EBFA15]').css({fill: rgb(user.color)});
                 var inv = {r: 255-user.color.r, g: 255-user.color.g, b: 255-user.color.b};
-                dummy.children('div').css({color: rgb(inv)});
+                dummy.children('div').css({color: '#fff'});
                 var shadow = (user.color.r + user.color.g + user.color.b)/3;
                 if(shadow > 255/2) shadow = 0;
                 else shadow = 255;
